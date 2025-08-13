@@ -1,0 +1,340 @@
+
+  
+ /* Home style */
+
+    body {
+      background-color: #f9fafb;
+    }
+
+    /* Navbar styles */
+    .navbar-brand {
+      font-weight: bold;
+      color: #000 !important;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+     
+    #navbarNav a {
+  font-weight: bold;
+}
+    .navbar-nav .nav-link {
+      color: #000 !important;
+      font-weight: 500;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #555 !important;
+    }
+
+
+.shining-text {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+  color: #0261af; /* Base text color */
+  overflow: hidden;
+  text-shadow: 0 0 8px #ffd700, 0 0 12px #ffae00; /* glowing gold effect */
+}
+
+.shining-text::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  animation: shine 2s infinite;
+}
+
+@keyframes shine {
+  0% {
+    left: -75%;
+  }
+  100% {
+    left: 125%;
+  }
+}
+
+    /* Hero section */
+    .hero-section {
+      position: relative;
+      width: 100%;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero-section img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(30, 58, 138, 0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+    }
+
+    .hero-content h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    .hero-content h1 span {
+      color: #fb923c;
+    }
+
+    .hero-content p {
+      margin-top: 1rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 1.125rem;
+    }
+
+    .hero-buttons {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .btn-orange,
+.btn-light-custom {
+  text-decoration: none; 
+}
+
+.btn-orange {
+  background-color: #f97316;
+  color: #fff;
+  border-radius: 9999px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+}
+
+.btn-orange:hover {
+  background-color: #ea580c;
+  color: #fff;
+}
+
+.btn-light-custom {
+  background-color: #fff;
+  color: #1f2937;
+  border-radius: 9999px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+}
+
+.btn-light-custom:hover {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+ 
+
+
+/* Mission Section Styling */
+
+
+.mission-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.mission-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.mission-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.mission-content h5 {
+  margin-bottom: 10px;
+  font-size: 1.125rem;
+}
+
+.mission-content p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.mission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Link colors */
+.link-red {
+  color: #dc2626;
+  font-weight: 600;
+  text-decoration: none;
+}
+.link-red:hover {
+  color: #b91c1c;
+}
+
+.link-green {
+  color: #16a34a;
+  font-weight: 600;
+  text-decoration: none;
+}
+.link-green:hover {
+  color: #15803d;
+}
+
+.link-blue {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+.link-blue:hover {
+  color: #1d4ed8;
+}
+
+.link-orange {
+  color: #f97316;
+  font-weight: 600;
+  text-decoration: none;
+}
+.link-orange:hover {
+  color: #ea580c;
+}
+
+
+/* About Section Styling */
+
+.text-orange {
+  color: #f97316;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.stat-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2563eb;
+}
+
+.mission-quote-section {
+  background-color: transparent;
+}
+
+.mission-quote-box {
+  background-color: #2563eb;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+
+/* Contact Section Styling */
+
+.text-orange {
+  color: #f97316;
+}
+
+.contact-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 12px; /* reduced from 20px */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 10px; /* reduced from 15px */
+  text-align: left;
+}
+
+.icon-box {
+  font-size: 1.3rem; /* reduced from 1.5rem */
+  margin-bottom: 4px; /* reduced from 8px */
+}
+
+.form-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 35px; /* increased from 25px */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+}
+
+.cta-section {
+  background-color: transparent;
+}
+
+.cta-box {
+  background-color: #f97316;
+  max-width: 900px;
+  margin: auto;
+}
+
+.btn-light.text-orange {
+  color: #f97316 !important;
+}
+
+
+/* Footer Section Styling */
+.footer-section {
+  background-color: #0d4eb3;
+}
+
+.bg-orange {
+  background-color: #f97316;
+  width: 35px;
+  height: 35px;
+  font-size: 18px;
+}
+
+.footer-link {
+  color: #ffffffcc;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #fff;
+}
+
+.footer-logo {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+}
